@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Inglés australiano para el trabajo · Pablo Agusto</title>
+<meta name="description" content="225 frases de oficina en inglés australiano, con el original y su significado en español.">
+<style>
+:root{
+ /* Mismos tokens que pabloagusto.vercel.app: un solo tema claro, celeste y azul marino */
+ --blue-700:#0369A1;--blue-900:#0C4A6E;--sky-200:#BAE6FD;--sky-100:#E0F2FE;--sky-50:#F0F9FF;--slate-600:#475569;--white:#FFFFFF;--green-700:#15803D;--green-50:#F0FDF4;
+ --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-6:24px;--sp-8:40px;--sp-12:72px;--r:10px;
+ --color-primary:var(--blue-700);--color-fg:var(--blue-900);--color-bg:var(--sky-50);--color-soft:var(--slate-600);
+ --color-border:var(--sky-200);--color-surface:var(--white);--color-tint:var(--sky-100);--color-ok:var(--green-700);--color-ok-bg:var(--green-50);
+ --font:system-ui,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,Consolas,monospace;
+ color-scheme:light
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:17px/1.6 var(--font);color:var(--color-fg);background:var(--color-bg)}
+a{color:var(--color-primary)}
+:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px;border-radius:4px}
+main{max-width:860px;margin:auto;padding-block:var(--sp-8) var(--sp-12);padding-left:max(var(--sp-6),env(safe-area-inset-left,0px));padding-right:max(var(--sp-6),env(safe-area-inset-right,0px))}
+.volver{display:inline-block;font-size:14px;color:var(--color-soft);text-decoration:none;margin-bottom:var(--sp-8)}
+.volver:hover{color:var(--color-primary)}
+.ceja{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--color-primary);margin:0 0 var(--sp-2)}
+h1{font-size:clamp(38px,7.5vw,60px);line-height:1.05;margin:0 0 var(--sp-3);letter-spacing:-.02em;text-wrap:balance}
+.lead{font-size:clamp(19px,3vw,23px);max-width:34em;margin:0 0 var(--sp-4)}
+.cifras{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-6);font:14px/1.4 var(--mono);color:var(--color-soft);margin:0 0 var(--sp-8);padding:0;list-style:none}
+.cifras b{color:var(--color-fg);font-variant-numeric:tabular-nums}
+/* barra de estudio */
+.barra{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--color-bg);border-bottom:1px solid var(--color-border);padding-block:var(--sp-3);margin-bottom:var(--sp-8);display:grid;gap:var(--sp-3)}
+.fila{display:flex;flex-wrap:wrap;gap:var(--sp-2);align-items:center}
+.buscar{flex:1 1 240px;min-width:0;font:inherit;font-size:16px;color:var(--color-fg);background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--r);padding:10px 14px}
+.buscar::placeholder{color:var(--color-soft)}
+.btn{font:600 15px/1 var(--font);color:var(--color-primary);background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--r);padding:12px 16px;cursor:pointer}
+.btn[aria-pressed="true"]{background:var(--color-primary);border-color:var(--color-primary);color:var(--white)}
+.indice{display:flex;gap:var(--sp-2);overflow-x:auto;scrollbar-width:none;margin:0;padding:0;list-style:none}
+.indice a{display:block;white-space:nowrap;font-size:14px;text-decoration:none;color:var(--color-fg);padding:6px 12px;border-radius:999px;background:var(--color-tint)}
+.indice a:hover{background:var(--color-border)}
+.estado{font-size:14px;color:var(--color-soft);margin:0}
+/* secciones */
+section{margin-bottom:var(--sp-12);scroll-margin-top:150px}
+h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--color-primary);margin:0 0 var(--sp-2)}
+h3{font-size:clamp(26px,4.5vw,34px);line-height:1.15;letter-spacing:-.01em;margin:0 0 var(--sp-2);text-wrap:balance}
+.intro{color:var(--color-soft);max-width:40em;margin:0 0 var(--sp-6)}
+.claves{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:var(--sp-3);margin:0 0 var(--sp-6);padding:0;list-style:none}
+.clave{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--r);padding:var(--sp-4);display:grid;gap:var(--sp-1);align-content:start}
+.clave b{font-size:19px;color:var(--color-primary)}
+.clave span{font-size:15px}
+.clave code{font:13px/1.5 var(--mono);color:var(--color-soft)}
+.reglas{margin:0;padding:0;list-style:none;display:grid;gap:var(--sp-3)}
+.reglas li{padding-left:var(--sp-4);border-left:2px solid var(--color-border)}
+.reglas b{display:block}
+/* frases */
+.frases{list-style:none;margin:0;padding:0;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--r);overflow:hidden}
+.frase{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:var(--sp-3);padding:var(--sp-4) var(--sp-6) var(--sp-4) var(--sp-4);border-top:1px solid var(--color-border)}
+.frase:first-child{border-top:0}
+.n{font:600 14px/1.9 var(--mono);color:var(--color-primary);font-variant-numeric:tabular-nums;text-align:right}
+.cuerpo{display:grid;gap:2px;min-width:0}
+.au{font-size:19px;font-weight:600;line-height:1.4;margin:0}
+.es{margin:0}
+.orig{margin:var(--sp-1) 0 0;font-size:14px;color:var(--color-soft)}
+.orig s{text-decoration-color:var(--color-border)}
+.igual{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--color-ok);background:var(--color-ok-bg);border-radius:999px;padding:2px 10px}
+.nota{margin:var(--sp-1) 0 0;font-size:14px}
+.nota b{color:var(--color-primary)}
+/* modo estudio: se ve solo la frase australiana; tocar la fila revela el resto */
+.estudio .frase{cursor:pointer}
+.estudio .frase:not(.vista) :is(.es,.orig,.nota){filter:blur(7px);user-select:none}
+.estudio .frase:hover{background:var(--color-bg)}
+.vacio{background:var(--color-surface);border:1px dashed var(--color-border);border-radius:var(--r);padding:var(--sp-6);color:var(--color-soft)}
+footer{border-top:1px solid var(--color-border);padding-top:var(--sp-6);font-size:14px;color:var(--color-soft)}
+footer p{margin:0 0 var(--sp-2);max-width:44em}
+@media (max-width:560px){
+ body{font-size:16px}
+ .frase{grid-template-columns:2.2em minmax(0,1fr);padding:var(--sp-4) var(--sp-4) var(--sp-4) var(--sp-2)}
+ .au{font-size:18px}
+ section{scroll-margin-top:190px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.estudio .frase :is(.es,.orig,.nota){transition:filter .2s}}
+</style>
+</head>
+<body>
+<main class="guia">
+<a class="volver" href="https://pabloagusto.vercel.app/">← Pablo Agusto</a>
+<p class="ceja">Guía de estudio · en-AU</p>
+<h1>Inglés australiano para el trabajo</h1>
+<p class="lead">Las 225 frases de oficina del carrusel de @dcfluency, dichas como las diría un australiano, con su significado en español.</p>
+<ul class="cifras"><li><b>225</b> frases</li><li><b>5</b> contextos</li><li><b>12</b> palabras clave</li></ul>
+<div class="barra"><div class="fila"><input id="buscar" class="buscar" type="search" placeholder="Buscar en inglés o en español" autocomplete="off" aria-label="Buscar frases"><button id="estudio" class="btn" type="button" aria-pressed="false">Modo estudio</button></div><ul class="indice"><li><a href="#claves">Claves</a></li><li><a href="#reuniones">Reuniones</a></li><li><a href="#feedback">Feedback</a></li><li><a href="#negociar">Negociar</a></li><li><a href="#correos">Correos</a></li><li><a href="#liderazgo">Liderazgo</a></li></ul><p id="estado" class="estado" aria-live="polite"></p></div>
+<section id="claves"><h2>Antes de empezar</h2><h3>Claves del inglés australiano</h3><p class="intro">Estas palabras aparecen en toda la guía. Si las entendés, entendés la mitad de una reunión en Canberra.</p><ul class="claves">
+<li class="clave"><b lang="en-AU">reckon</b><span>creer, opinar</span><code lang="en-AU">I reckon that&#x27;s worth a look.</code></li>
+<li class="clave"><b lang="en-AU">happy to…</b><span>con gusto, no tengo problema en…</span><code lang="en-AU">Happy to help with that.</code></li>
+<li class="clave"><b lang="en-AU">across it</b><span>estar al tanto</span><code lang="en-AU">Is everyone across this?</code></li>
+<li class="clave"><b lang="en-AU">no worries · too easy</b><span>no hay problema, de nada</span><code lang="en-AU">Too easy, I&#x27;ll send it now.</code></li>
+<li class="clave"><b lang="en-AU">heaps</b><span>mucho, muchos</span><code lang="en-AU">Thanks heaps.</code></li>
+<li class="clave"><b lang="en-AU">keen</b><span>con ganas, interesado</span><code lang="en-AU">I&#x27;m keen to hear your thoughts.</code></li>
+<li class="clave"><b lang="en-AU">have a go · have a crack</b><span>intentarlo</span><code lang="en-AU">Have a crack at the first draft.</code></li>
+<li class="clave"><b lang="en-AU">sort it</b><span>resolverlo, arreglarlo</span><code lang="en-AU">Leave it with me, I&#x27;ll sort it.</code></li>
+<li class="clave"><b lang="en-AU">stoked</b><span>muy contento</span><code lang="en-AU">You should be stoked with this.</code></li>
+<li class="clave"><b lang="en-AU">arvo</b><span>la tarde</span><code lang="en-AU">I&#x27;m free Tuesday arvo.</code></li>
+<li class="clave"><b lang="en-AU">COB</b><span>fin del día laboral (close of business)</span><code lang="en-AU">I&#x27;ll get back to you by COB Friday.</code></li>
+<li class="clave"><b lang="en-AU">cheers</b><span>gracias, o saludo al cerrar un correo</span><code lang="en-AU">Cheers, Pablo</code></li>
+</ul><ul class="reglas">
+<li><b>«Table» es lo contrario</b>En Australia «table a topic» es presentarlo para discutirlo. En EE. UU. es postergarlo.</li>
+<li><b>Se dice menos de lo que se piensa</b>«Not bad» es muy bien. «A bit of an issue» es un problema serio.</li>
+<li><b>Nada de autobombo</b>Se elogia al equipo, no a uno mismo. Lo exagerado suena falso.</li>
+<li><b>Ortografía británica</b>prioritise, finalise, colour, labour, judgement, program.</li>
+<li><b>Fechas día/mes</b>05/03 es el 5 de marzo.</li>
+</ul></section>
+<section id="reuniones" data-frases><h2>Contexto 01 · Meetings &amp; presentations</h2><h3>Reuniones y presentaciones</h3><p class="intro">Una reunión corta es un «catch-up». «Conscious of time» es la forma educada de apurar.</p><ol class="frases">
+<li class="frase"><span class="n">01</span><div class="cuerpo"><p class="au" lang="en-AU">Righto, let&#x27;s kick off.</p><p class="es">Empecemos.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s get the ball rolling</span></p>
+</div></li>
+<li class="frase"><span class="n">02</span><div class="cuerpo"><p class="au" lang="en-AU">Can we just go back to…?</p><p class="es">Quiero volver a…</p>
+<p class="orig">En el post: <span lang="en">I want to circle back to…</span></p>
+</div></li>
+<li class="frase"><span class="n">03</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s park this for now.</p><p class="es">Dejémoslo para después.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s table this for now</span></p>
+<p class="nota"><b>Ojo:</b> En Australia «table» significa lo contrario.</p>
+</div></li>
+<li class="frase"><span class="n">04</span><div class="cuerpo"><p class="au" lang="en-AU">Where are we at with this?</p><p class="es">¿Cómo vamos con esto?</p>
+<p class="orig">En el post: <span lang="en">Where do we stand on this?</span></p>
+</div></li>
+<li class="frase"><span class="n">05</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s chat about this after the meeting.</p><p class="es">Lo hablamos aparte.</p>
+<p class="orig">En el post: <span lang="en">Can we take this offline?</span></p>
+</div></li>
+<li class="frase"><span class="n">06</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s run through the agenda.</p><p class="es">Repasemos la agenda.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">07</span><div class="cuerpo"><p class="au" lang="en-AU">I just want to flag…</p><p class="es">Quiero que noten…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to draw your attention to…</span></p>
+</div></li>
+<li class="frase"><span class="n">08</span><div class="cuerpo"><p class="au" lang="en-AU">So, to wrap up…</p><p class="es">Para resumir…</p>
+<p class="orig">En el post: <span lang="en">To sum up what we&#x27;ve discussed</span></p>
+</div></li>
+<li class="frase"><span class="n">09</span><div class="cuerpo"><p class="au" lang="en-AU">Anyone got anything else?</p><p class="es">¿Alguien quiere añadir algo?</p>
+<p class="orig">En el post: <span lang="en">Does anyone have anything to add?</span></p>
+</div></li>
+<li class="frase"><span class="n">10</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s break this down.</p><p class="es">Vamos a desglosarlo.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">11</span><div class="cuerpo"><p class="au" lang="en-AU">Sounds like we&#x27;re all on the same page.</p><p class="es">Parece que estamos de acuerdo.</p>
+<p class="orig">En el post: <span lang="en">I think we&#x27;re on the same page</span></p>
+</div></li>
+<li class="frase"><span class="n">12</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not get ahead of ourselves.</p><p class="es">No nos adelantemos.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">13</span><div class="cuerpo"><p class="au" lang="en-AU">Yeah, fair enough.</p><p class="es">Es un punto válido.</p>
+<p class="orig">En el post: <span lang="en">That&#x27;s a fair point</span></p>
+</div></li>
+<li class="frase"><span class="n">14</span><div class="cuerpo"><p class="au" lang="en-AU">Just to play devil&#x27;s advocate…</p><p class="es">Déjame hacer de abogado del diablo.</p>
+<p class="orig">En el post: <span lang="en">Let me play devil&#x27;s advocate</span></p>
+</div></li>
+<li class="frase"><span class="n">15</span><div class="cuerpo"><p class="au" lang="en-AU">Can we park that?</p><p class="es">¿Lo dejamos pendiente?</p>
+<p class="orig">En el post: <span lang="en">Can we put a pin in that?</span></p>
+</div></li>
+<li class="frase"><span class="n">16</span><div class="cuerpo"><p class="au" lang="en-AU">Just want to make sure we&#x27;re all across this.</p><p class="es">Quiero que todos estemos al tanto.</p>
+<p class="orig">En el post: <span lang="en">I want to make sure we&#x27;re aligned</span></p>
+</div></li>
+<li class="frase"><span class="n">17</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s catch up on this next week.</p><p class="es">Lo hablamos la próxima semana.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s touch base on this next week</span></p>
+</div></li>
+<li class="frase"><span class="n">18</span><div class="cuerpo"><p class="au" lang="en-AU">Leave that with me.</p><p class="es">Yo me encargo de eso.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;ll take that as an action item</span></p>
+</div></li>
+<li class="frase"><span class="n">19</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s finish up with…</p><p class="es">Cerremos con…</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s wrap up with…</span></p>
+</div></li>
+<li class="frase"><span class="n">20</span><div class="cuerpo"><p class="au" lang="en-AU">Can I just flag something?</p><p class="es">Quiero señalar algo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to flag something</span></p>
+</div></li>
+<li class="frase"><span class="n">21</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s keep our eye on the ball.</p><p class="es">No perdamos el objetivo.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not lose sight of the goal</span></p>
+</div></li>
+<li class="frase"><span class="n">22</span><div class="cuerpo"><p class="au" lang="en-AU">Can we come back to that?</p><p class="es">¿Podemos volver a eso?</p>
+<p class="orig">En el post: <span lang="en">Can we circle back to that?</span></p>
+</div></li>
+<li class="frase"><span class="n">23</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s take a step back.</p><p class="es">Demos un paso atrás.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">24</span><div class="cuerpo"><p class="au" lang="en-AU">I reckon that&#x27;s worth a look.</p><p class="es">Creo que vale la pena verlo.</p>
+<p class="orig">En el post: <span lang="en">I think that&#x27;s worth exploring</span></p>
+</div></li>
+<li class="frase"><span class="n">25</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s keep this moving.</p><p class="es">Mantengamos el ritmo y el tema.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s keep this on track</span></p>
+</div></li>
+<li class="frase"><span class="n">26</span><div class="cuerpo"><p class="au" lang="en-AU">I won&#x27;t labour the point.</p><p class="es">No quiero insistir demasiado.</p>
+<p class="orig">En el post: <span lang="en">I don&#x27;t want to belabor the point</span></p>
+<p class="nota"><b>Ojo:</b> Se escribe «labour».</p>
+</div></li>
+<li class="frase"><span class="n">27</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s address the elephant in the room.</p><p class="es">Hablemos de lo obvio que nadie dice.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">28</span><div class="cuerpo"><p class="au" lang="en-AU">Can we get a quick update on where things are at?</p><p class="es">¿Cómo va todo, rápidamente?</p>
+<p class="orig">En el post: <span lang="en">Can we get a quick status update?</span></p>
+</div></li>
+<li class="frase"><span class="n">29</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s make sure everyone&#x27;s across it.</p><p class="es">Que todos estén al tanto.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s make sure we&#x27;re all on the same page</span></p>
+</div></li>
+<li class="frase"><span class="n">30</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll hand over to…</p><p class="es">Le doy la palabra a…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to open the floor to…</span></p>
+</div></li>
+<li class="frase"><span class="n">31</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not go down that rabbit hole.</p><p class="es">No nos metamos en un tema sin fin.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">32</span><div class="cuerpo"><p class="au" lang="en-AU">That&#x27;s one for another meeting.</p><p class="es">Eso es para otra reunión.</p>
+<p class="orig">En el post: <span lang="en">That&#x27;s outside the scope of this meeting</span></p>
+</div></li>
+<li class="frase"><span class="n">33</span><div class="cuerpo"><p class="au" lang="en-AU">Just conscious of time…</p><p class="es">Cuidemos el tiempo.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s be mindful of time</span></p>
+</div></li>
+<li class="frase"><span class="n">34</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll line this up for next week.</p><p class="es">Lo dejo preparado para la próxima semana.</p>
+<p class="orig">En el post: <span lang="en">I want to tee this up for next week</span></p>
+</div></li>
+<li class="frase"><span class="n">35</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s give this the time it needs.</p><p class="es">Démosle el tiempo que merece.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s give this the attention it deserves</span></p>
+</div></li>
+<li class="frase"><span class="n">36</span><div class="cuerpo"><p class="au" lang="en-AU">Can we land on a decision?</p><p class="es">¿Podemos decidir esto?</p>
+<p class="orig">En el post: <span lang="en">Can we get a decision on this?</span></p>
+</div></li>
+<li class="frase"><span class="n">37</span><div class="cuerpo"><p class="au" lang="en-AU">It doesn&#x27;t have to be perfect.</p><p class="es">Que lo perfecto no arruine lo bueno.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not let perfect be the enemy of good</span></p>
+</div></li>
+<li class="frase"><span class="n">38</span><div class="cuerpo"><p class="au" lang="en-AU">What if we tried it a different way?</p><p class="es">Propongo otro enfoque.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to propose a different approach</span></p>
+</div></li>
+<li class="frase"><span class="n">39</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s workshop it.</p><p class="es">Trabajémoslo juntos.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s workshop this together</span></p>
+<p class="nota"><b>Ojo:</b> Muy usado en Australia.</p>
+</div></li>
+<li class="frase"><span class="n">40</span><div class="cuerpo"><p class="au" lang="en-AU">Can we put a number on it?</p><p class="es">¿Podemos medir el impacto?</p>
+<p class="orig">En el post: <span lang="en">Can we quantify the impact?</span></p>
+</div></li>
+<li class="frase"><span class="n">41</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s grab the quick wins first.</p><p class="es">Empecemos por lo fácil.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s identify the low-hanging fruit</span></p>
+</div></li>
+<li class="frase"><span class="n">42</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d push back on that a bit.</p><p class="es">No estoy del todo de acuerdo.</p>
+<p class="orig">En el post: <span lang="en">I want to push back on that slightly</span></p>
+</div></li>
+<li class="frase"><span class="n">43</span><div class="cuerpo"><p class="au" lang="en-AU">So what are the next steps?</p><p class="es">Hagámoslo concreto.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s make this actionable</span></p>
+</div></li>
+<li class="frase"><span class="n">44</span><div class="cuerpo"><p class="au" lang="en-AU">Who&#x27;s going to own this?</p><p class="es">¿Quién se hace cargo?</p>
+<p class="orig">En el post: <span lang="en">Can we assign ownership of this?</span></p>
+</div></li>
+<li class="frase"><span class="n">45</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s lock in some dates.</p><p class="es">Fijemos fechas.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s set a clear timeline</span></p>
+</div></li>
+<li class="frase"><span class="n">46</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s come back to this once we&#x27;ve got the numbers.</p><p class="es">Lo retomamos con los datos.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to revisit this after more data</span></p>
+</div></li>
+<li class="frase"><span class="n">47</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not try to do everything at once.</p><p class="es">No intentemos abarcar todo.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not boil the ocean</span></p>
+</div></li>
+<li class="frase"><span class="n">48</span><div class="cuerpo"><p class="au" lang="en-AU">That&#x27;s a good place to start.</p><p class="es">Es un buen punto de partida.</p>
+<p class="orig">En el post: <span lang="en">That&#x27;s a good conversation starter</span></p>
+</div></li>
+<li class="frase"><span class="n">49</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s finish with who&#x27;s doing what.</p><p class="es">Cerremos con quién hace qué.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s end with clear next steps</span></p>
+</div></li>
+<li class="frase"><span class="n">50</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s go ahead with it.</p><p class="es">Aprobémoslo.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s give this the green light</span></p>
+</div></li>
+</ol></section>
+<section id="feedback" data-frases><h2>Contexto 02 · Feedback &amp; reviews</h2><h3>Feedback y evaluaciones</h3><p class="intro">Directo pero suave: se critica con «a bit» y se elogia con «good on you» o «you&#x27;re smashing it».</p><ol class="frases">
+<li class="frase"><span class="n">01</span><div class="cuerpo"><p class="au" lang="en-AU">What&#x27;s going really well is…</p><p class="es">Lo que funciona bien es…</p>
+<p class="orig">En el post: <span lang="en">Here&#x27;s what&#x27;s working well…</span></p>
+</div></li>
+<li class="frase"><span class="n">02</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d love to see a bit more…</p><p class="es">Me gustaría ver más de…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to see more of…</span></p>
+</div></li>
+<li class="frase"><span class="n">03</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s tighten this up a bit.</p><p class="es">Mejoremos esto.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s tighten this up</span></p>
+</div></li>
+<li class="frase"><span class="n">04</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;re getting there.</p><p class="es">Vas por buen camino.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;re on the right track</span></p>
+</div></li>
+<li class="frase"><span class="n">05</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s polish this up together.</p><p class="es">Pulámoslo juntos.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s refine this together</span></p>
+</div></li>
+<li class="frase"><span class="n">06</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ve noticed something keeps coming up.</p><p class="es">Veo algo que se repite.</p>
+<p class="orig">En el post: <span lang="en">I want to highlight a pattern I&#x27;m seeing</span></p>
+</div></li>
+<li class="frase"><span class="n">07</span><div class="cuerpo"><p class="au" lang="en-AU">Good on you, that&#x27;s a great result.</p><p class="es">¡Bien hecho! Celebremos el logro.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s celebrate that win</span></p>
+</div></li>
+<li class="frase"><span class="n">08</span><div class="cuerpo"><p class="au" lang="en-AU">There&#x27;s a bit of room to improve here.</p><p class="es">Hay espacio para mejorar.</p>
+<p class="orig">En el post: <span lang="en">There&#x27;s room for improvement here</span></p>
+</div></li>
+<li class="frase"><span class="n">09</span><div class="cuerpo"><p class="au" lang="en-AU">I reckon you should back yourself on…</p><p class="es">Te animo a confiar en ti con…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d encourage you to lean into…</span></p>
+</div></li>
+<li class="frase"><span class="n">10</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s build on that.</p><p class="es">Aprovechemos esa fortaleza.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s build on that strength</span></p>
+</div></li>
+<li class="frase"><span class="n">11</span><div class="cuerpo"><p class="au" lang="en-AU">I reckon there&#x27;s an opportunity here.</p><p class="es">Veo una oportunidad aquí.</p>
+<p class="orig">En el post: <span lang="en">I noticed an opportunity here</span></p>
+</div></li>
+<li class="frase"><span class="n">12</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s tackle this head-on.</p><p class="es">Abordémoslo de frente.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s address this head-on</span></p>
+</div></li>
+<li class="frase"><span class="n">13</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m going to push you a bit on this.</p><p class="es">Te voy a exigir un poco en esto.</p>
+<p class="orig">En el post: <span lang="en">I want to challenge you on this</span></p>
+</div></li>
+<li class="frase"><span class="n">14</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;re smashing it.</p><p class="es">Lo estás haciendo excelente.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;re hitting it out of the park</span></p>
+</div></li>
+<li class="frase"><span class="n">15</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s close the gap on…</p><p class="es">Cerremos la brecha en…</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">16</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d like you to take more ownership of this.</p><p class="es">Quiero que te hagas más cargo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to see more ownership here</span></p>
+</div></li>
+<li class="frase"><span class="n">17</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll be straight with you.</p><p class="es">Te lo digo sin rodeos.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not sugarcoat this</span></p>
+</div></li>
+<li class="frase"><span class="n">18</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;ve come a long way with this.</p><p class="es">Has crecido mucho en esto.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;ve grown a lot in this area</span></p>
+</div></li>
+<li class="frase"><span class="n">19</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s lift the bar here.</p><p class="es">Subamos el nivel.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s set a higher bar here</span></p>
+</div></li>
+<li class="frase"><span class="n">20</span><div class="cuerpo"><p class="au" lang="en-AU">I want to make sure you&#x27;ve got the support you need.</p><p class="es">Quiero que tengas el apoyo que necesitas.</p>
+<p class="orig">En el post: <span lang="en">I want to make sure you feel supported</span></p>
+</div></li>
+<li class="frase"><span class="n">21</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s learn from this.</p><p class="es">Aprendamos de esto.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s turn this into a learning moment</span></p>
+</div></li>
+<li class="frase"><span class="n">22</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;re going great guns.</p><p class="es">Vas con todo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m seeing great momentum from you</span></p>
+</div></li>
+<li class="frase"><span class="n">23</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s keep that going.</p><p class="es">No perdamos ese progreso.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not lose that progress</span></p>
+</div></li>
+<li class="frase"><span class="n">24</span><div class="cuerpo"><p class="au" lang="en-AU">Don&#x27;t sell yourself short, this was you.</p><p class="es">No te quites mérito, esto lo hiciste tú.</p>
+<p class="orig">En el post: <span lang="en">You should take more credit for this</span></p>
+</div></li>
+<li class="frase"><span class="n">25</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s prioritise this.</p><p class="es">Hagamos de esto una prioridad.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s make this a priority</span></p>
+</div></li>
+<li class="frase"><span class="n">26</span><div class="cuerpo"><p class="au" lang="en-AU">I want to unpack that a bit.</p><p class="es">Quiero profundizar en eso.</p>
+<p class="orig">En el post: <span lang="en">I want to unpack that a bit more</span></p>
+</div></li>
+<li class="frase"><span class="n">27</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s make sure this doesn&#x27;t keep happening.</p><p class="es">Que no se repita.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not let this become a recurring issue</span></p>
+</div></li>
+<li class="frase"><span class="n">28</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;ve really stepped up.</p><p class="es">Estás asumiendo mucho más.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;re stepping up in a big way</span></p>
+</div></li>
+<li class="frase"><span class="n">29</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s own this.</p><p class="es">Hagámonos responsables.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s hold ourselves accountable</span></p>
+</div></li>
+<li class="frase"><span class="n">30</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d like to see you have more of a go here.</p><p class="es">Quiero ver más iniciativa.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to see more initiative here</span></p>
+</div></li>
+<li class="frase"><span class="n">31</span><div class="cuerpo"><p class="au" lang="en-AU">What&#x27;s getting in the way here?</p><p class="es">¿Qué nos está frenando?</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s name what&#x27;s getting in the way</span></p>
+</div></li>
+<li class="frase"><span class="n">32</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;ve earned it.</p><p class="es">Te lo ganaste.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;ve earned that recognition</span></p>
+</div></li>
+<li class="frase"><span class="n">33</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not rest on our laurels.</p><p class="es">No nos conformemos.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">34</span><div class="cuerpo"><p class="au" lang="en-AU">I want to give a shout-out to…</p><p class="es">Quiero destacar algo excepcional.</p>
+<p class="orig">En el post: <span lang="en">I want to call out something exceptional</span></p>
+<p class="nota"><b>Ojo:</b> «Call out» también puede ser criticar.</p>
+</div></li>
+<li class="frase"><span class="n">35</span><div class="cuerpo"><p class="au" lang="en-AU">Credit where credit&#x27;s due.</p><p class="es">Reconozcamos a quien corresponde.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s give credit where it&#x27;s due</span></p>
+</div></li>
+<li class="frase"><span class="n">36</span><div class="cuerpo"><p class="au" lang="en-AU">I reckon you can aim higher here.</p><p class="es">Puedes apuntar más alto.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d push you to think bigger here</span></p>
+</div></li>
+<li class="frase"><span class="n">37</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s make sure this doesn&#x27;t fall through the cracks.</p><p class="es">Que no se nos olvide.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">38</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;re leading by example.</p><p class="es">Estás dando un gran ejemplo.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;re setting a great example</span></p>
+</div></li>
+<li class="frase"><span class="n">39</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s have a frank chat about…</p><p class="es">Hablemos con franqueza sobre…</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s have an honest conversation about…</span></p>
+</div></li>
+<li class="frase"><span class="n">40</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d like to see you have more of a crack at things.</p><p class="es">Quiero que te arriesgues más.</p>
+<p class="orig">En el post: <span lang="en">I want to see you take more risks</span></p>
+</div></li>
+<li class="frase"><span class="n">41</span><div class="cuerpo"><p class="au" lang="en-AU">This isn&#x27;t personal.</p><p class="es">No es nada personal.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not make this personal</span></p>
+</div></li>
+<li class="frase"><span class="n">42</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;ve totally turned this around.</p><p class="es">Le diste vuelta por completo.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;ve turned this around completely</span></p>
+</div></li>
+<li class="frase"><span class="n">43</span><div class="cuerpo"><p class="au" lang="en-AU">Keep it up!</p><p class="es">¡Sigue así!</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s keep that energy going</span></p>
+</div></li>
+<li class="frase"><span class="n">44</span><div class="cuerpo"><p class="au" lang="en-AU">Happy to work on this with you.</p><p class="es">Con gusto lo trabajo contigo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to partner with you on this</span></p>
+</div></li>
+<li class="frase"><span class="n">45</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not overthink this.</p><p class="es">No le demos tantas vueltas.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">46</span><div class="cuerpo"><p class="au" lang="en-AU">You should be stoked with this.</p><p class="es">Deberías estar orgulloso de esto.</p>
+<p class="orig">En el post: <span lang="en">You should be proud of this work</span></p>
+</div></li>
+<li class="frase"><span class="n">47</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s aim a bit higher next time.</p><p class="es">Apuntemos más alto la próxima.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s aim higher next time</span></p>
+</div></li>
+<li class="frase"><span class="n">48</span><div class="cuerpo"><p class="au" lang="en-AU">Tell me what&#x27;s in your way and I&#x27;ll sort it.</p><p class="es">Dime qué te frena y lo resuelvo.</p>
+<p class="orig">En el post: <span lang="en">I want to clear any roadblocks for you</span></p>
+</div></li>
+<li class="frase"><span class="n">49</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s make this a habit.</p><p class="es">Hagamos de esto un hábito.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">50</span><div class="cuerpo"><p class="au" lang="en-AU">You&#x27;re making a real difference.</p><p class="es">Estás marcando la diferencia.</p>
+<p class="orig">En el post: <span lang="en">You&#x27;re making a real impact</span></p>
+</div></li>
+</ol></section>
+<section id="negociar" data-frases><h2>Contexto 03 · Negotiation &amp; pushback</h2><h3>Negociar y objetar</h3><p class="intro">Se discrepa con frases suaves: «I&#x27;m not sure I&#x27;m with you on that» puede ser un no rotundo.</p><ol class="frases">
+<li class="frase"><span class="n">01</span><div class="cuerpo"><p class="au" lang="en-AU">Yeah, I hear you, but let&#x27;s look at the bigger picture.</p><p class="es">Te entiendo, pero veamos el panorama.</p>
+<p class="orig">En el post: <span lang="en">I hear you, but let&#x27;s look at the big picture</span></p>
+</div></li>
+<li class="frase"><span class="n">02</span><div class="cuerpo"><p class="au" lang="en-AU">Fair enough, but my worry is…</p><p class="es">Es justo, pero me preocupa…</p>
+<p class="orig">En el post: <span lang="en">That&#x27;s fair, but here&#x27;s my concern</span></p>
+</div></li>
+<li class="frase"><span class="n">03</span><div class="cuerpo"><p class="au" lang="en-AU">Yeah, I take your point.</p><p class="es">Acepto ese punto.</p>
+<p class="orig">En el post: <span lang="en">I take that point</span></p>
+</div></li>
+<li class="frase"><span class="n">04</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s keep the end goal in mind.</p><p class="es">No perdamos el objetivo.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not lose sight of the goal</span></p>
+</div></li>
+<li class="frase"><span class="n">05</span><div class="cuerpo"><p class="au" lang="en-AU">I see it a bit differently.</p><p class="es">Lo veo distinto.</p>
+<p class="orig">En el post: <span lang="en">I see things differently</span></p>
+</div></li>
+<li class="frase"><span class="n">06</span><div class="cuerpo"><p class="au" lang="en-AU">Can I offer another way of looking at it?</p><p class="es">Te propongo otra perspectiva.</p>
+<p class="orig">En el post: <span lang="en">Let me offer a different perspective</span></p>
+</div></li>
+<li class="frase"><span class="n">07</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m not sure I&#x27;m with you on that.</p><p class="es">No estoy de acuerdo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m not sure I agree with that</span></p>
+<p class="nota"><b>Ojo:</b> Suave en la forma, firme en el fondo.</p>
+</div></li>
+<li class="frase"><span class="n">08</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s find where we agree.</p><p class="es">Encontremos puntos en común.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s find common ground</span></p>
+</div></li>
+<li class="frase"><span class="n">09</span><div class="cuerpo"><p class="au" lang="en-AU">Can we meet halfway?</p><p class="es">¿Nos encontramos a mitad de camino?</p>
+<p class="orig">En el post: <span lang="en">Can we meet in the middle?</span></p>
+</div></li>
+<li class="frase"><span class="n">10</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d push back on that a little.</p><p class="es">Quiero objetar eso.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to push back on that</span></p>
+</div></li>
+<li class="frase"><span class="n">11</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not rush into this.</p><p class="es">No apuremos esta decisión.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not rush this decision</span></p>
+</div></li>
+<li class="frase"><span class="n">12</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m leaning towards a different approach.</p><p class="es">Me inclino por otro enfoque.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m leaning toward a different approach</span></p>
+<p class="nota"><b>Ojo:</b> Se dice «towards».</p>
+</div></li>
+<li class="frase"><span class="n">13</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s weigh up the pros and cons.</p><p class="es">Sopesemos pros y contras.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s weigh the trade-offs</span></p>
+</div></li>
+<li class="frase"><span class="n">14</span><div class="cuerpo"><p class="au" lang="en-AU">That&#x27;s a no-go for me.</p><p class="es">Eso no va para mí.</p>
+<p class="orig">En el post: <span lang="en">That&#x27;s a non-starter for me</span></p>
+</div></li>
+<li class="frase"><span class="n">15</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s deal with these one at a time.</p><p class="es">Veamos los temas por separado.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s separate the issues</span></p>
+</div></li>
+<li class="frase"><span class="n">16</span><div class="cuerpo"><p class="au" lang="en-AU">Let me have a think about it.</p><p class="es">Déjame pensarlo.</p>
+<p class="orig">En el post: <span lang="en">I need to think about this more</span></p>
+</div></li>
+<li class="frase"><span class="n">17</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not paint ourselves into a corner.</p><p class="es">No nos acorralemos.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">18</span><div class="cuerpo"><p class="au" lang="en-AU">Can we come back to this once we&#x27;ve got more data?</p><p class="es">¿Lo retomamos con más datos?</p>
+<p class="orig">En el post: <span lang="en">Can we revisit this with more data?</span></p>
+</div></li>
+<li class="frase"><span class="n">19</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m happy to give a bit on…</p><p class="es">Estoy dispuesto a ceder en…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m willing to compromise on…</span></p>
+</div></li>
+<li class="frase"><span class="n">20</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not let this throw us off track.</p><p class="es">Que esto no nos desvíe.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not let this derail us</span></p>
+</div></li>
+<li class="frase"><span class="n">21</span><div class="cuerpo"><p class="au" lang="en-AU">Can you walk me through your thinking?</p><p class="es">Explícame tu razonamiento.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to understand your reasoning</span></p>
+</div></li>
+<li class="frase"><span class="n">22</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s keep emotions out of it.</p><p class="es">Dejemos las emociones de lado.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s take emotion out of it</span></p>
+</div></li>
+<li class="frase"><span class="n">23</span><div class="cuerpo"><p class="au" lang="en-AU">That doesn&#x27;t really work for us.</p><p class="es">Eso no nos sirve.</p>
+<p class="orig">En el post: <span lang="en">That doesn&#x27;t work for our side</span></p>
+</div></li>
+<li class="frase"><span class="n">24</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s focus on what we can control.</p><p class="es">Enfoquémonos en lo que podemos controlar.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">25</span><div class="cuerpo"><p class="au" lang="en-AU">I reckon we&#x27;re overcomplicating this.</p><p class="es">Creo que lo estamos complicando.</p>
+<p class="orig">En el post: <span lang="en">I think we&#x27;re overcomplicating this</span></p>
+</div></li>
+<li class="frase"><span class="n">26</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not assume anything.</p><p class="es">No supongamos nada.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not make assumptions here</span></p>
+</div></li>
+<li class="frase"><span class="n">27</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d like to put my concerns on the table.</p><p class="es">Quiero exponer mis preocupaciones.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to table my concerns</span></p>
+<p class="nota"><b>Ojo:</b> Aquí «table» sí significa presentar.</p>
+</div></li>
+<li class="frase"><span class="n">28</span><div class="cuerpo"><p class="au" lang="en-AU">Can we agree to disagree?</p><p class="es">¿Aceptamos que pensamos distinto?</p>
+<p class="orig">En el post: <span lang="en">Can we agree to disagree on this?</span></p>
+</div></li>
+<li class="frase"><span class="n">29</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not move the goalposts.</p><p class="es">No cambiemos las reglas a mitad de camino.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">30</span><div class="cuerpo"><p class="au" lang="en-AU">I need a bit more clarity before I sign off on this.</p><p class="es">Necesito más claridad antes de aprobarlo.</p>
+<p class="orig">En el post: <span lang="en">I need more clarity before committing</span></p>
+</div></li>
+<li class="frase"><span class="n">31</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not mix up the two issues.</p><p class="es">No mezclemos los dos temas.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not conflate the two issues</span></p>
+</div></li>
+<li class="frase"><span class="n">32</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m prepared to walk away.</p><p class="es">Estoy dispuesto a retirarme.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">33</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s be clear on what&#x27;s in and what&#x27;s out first.</p><p class="es">Primero dejemos claros los límites.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s establish clear boundaries first</span></p>
+</div></li>
+<li class="frase"><span class="n">34</span><div class="cuerpo"><p class="au" lang="en-AU">That&#x27;s a dealbreaker.</p><p class="es">Eso rompe el trato.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">35</span><div class="cuerpo"><p class="au" lang="en-AU">We&#x27;re going round in circles.</p><p class="es">Estamos dando vueltas.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not go in circles</span></p>
+</div></li>
+<li class="frase"><span class="n">36</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll sleep on it.</p><p class="es">Lo pienso esta noche.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to sleep on it</span></p>
+</div></li>
+<li class="frase"><span class="n">37</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s put our cards on the table.</p><p class="es">Pongamos las cartas sobre la mesa.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">38</span><div class="cuerpo"><p class="au" lang="en-AU">Is there a way we both come out ahead?</p><p class="es">¿Hay una solución buena para ambos?</p>
+<p class="orig">En el post: <span lang="en">Can we find a win-win here?</span></p>
+</div></li>
+<li class="frase"><span class="n">39</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m not really comfortable with that.</p><p class="es">No me siento cómodo con eso.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m not comfortable with that</span></p>
+</div></li>
+<li class="frase"><span class="n">40</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s get to the bottom of it.</p><p class="es">Vayamos a la causa raíz.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s address the root cause</span></p>
+</div></li>
+<li class="frase"><span class="n">41</span><div class="cuerpo"><p class="au" lang="en-AU">I think we&#x27;ve got our wires crossed.</p><p class="es">Creo que hay un malentendido.</p>
+<p class="orig">En el post: <span lang="en">I think there&#x27;s a misunderstanding</span></p>
+</div></li>
+<li class="frase"><span class="n">42</span><div class="cuerpo"><p class="au" lang="en-AU">No hard feelings.</p><p class="es">No lo tomemos personal.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not take this personally</span></p>
+</div></li>
+<li class="frase"><span class="n">43</span><div class="cuerpo"><p class="au" lang="en-AU">Just want to flag a risk here.</p><p class="es">Quiero señalar un riesgo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to flag a risk here</span></p>
+</div></li>
+<li class="frase"><span class="n">44</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not bite off more than we can chew.</p><p class="es">No nos comprometamos de más.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not overcommit</span></p>
+</div></li>
+<li class="frase"><span class="n">45</span><div class="cuerpo"><p class="au" lang="en-AU">Can we nail down the scope?</p><p class="es">¿Definimos mejor el alcance?</p>
+<p class="orig">En el post: <span lang="en">Can we scope this more precisely?</span></p>
+</div></li>
+<li class="frase"><span class="n">46</span><div class="cuerpo"><p class="au" lang="en-AU">How about we split the difference?</p><p class="es">Propongo un punto intermedio.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to propose a middle ground</span></p>
+</div></li>
+<li class="frase"><span class="n">47</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not cut corners.</p><p class="es">No sacrifiquemos calidad por velocidad.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not sacrifice quality for speed</span></p>
+</div></li>
+<li class="frase"><span class="n">48</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll need to check with the team.</p><p class="es">Tengo que consultarlo con mi equipo.</p>
+<p class="orig">En el post: <span lang="en">I need to run this by my team</span></p>
+</div></li>
+<li class="frase"><span class="n">49</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not set a precedent we&#x27;ll regret.</p><p class="es">No creemos un precedente que lamentemos.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">50</span><div class="cuerpo"><p class="au" lang="en-AU">I reckon we can do better than that.</p><p class="es">Creo que podemos mejorarlo.</p>
+<p class="orig">En el post: <span lang="en">I think we can do better than that</span></p>
+</div></li>
+</ol></section>
+<section id="correos" data-frases><h2>Contexto 04 · Email &amp; written comms</h2><h3>Correos y escritura</h3><p class="intro">Se abre con «Hi» y se cierra con «Cheers» o «Thanks». «Kind regards» queda para clientes y trámites.</p><ol class="frases">
+<li class="frase"><span class="n">01</span><div class="cuerpo"><p class="au" lang="en-AU">Just following up on…</p><p class="es">Doy seguimiento a…</p>
+<p class="orig">En el post: <span lang="en">I wanted to follow up on…</span></p>
+</div></li>
+<li class="frase"><span class="n">02</span><div class="cuerpo"><p class="au" lang="en-AU">As discussed, I&#x27;ll go ahead with…</p><p class="es">Como hablamos, sigo con…</p>
+<p class="orig">En el post: <span lang="en">As discussed, I&#x27;ll proceed with…</span></p>
+</div></li>
+<li class="frase"><span class="n">03</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ve attached…</p><p class="es">Adjunto…</p>
+<p class="orig">En el post: <span lang="en">Please find attached…</span></p>
+</div></li>
+<li class="frase"><span class="n">04</span><div class="cuerpo"><p class="au" lang="en-AU">Just checking in on…</p><p class="es">Solo consulto cómo va…</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">05</span><div class="cuerpo"><p class="au" lang="en-AU">From now on, we&#x27;ll…</p><p class="es">De ahora en adelante…</p>
+<p class="orig">En el post: <span lang="en">Going forward, we&#x27;ll…</span></p>
+</div></li>
+<li class="frase"><span class="n">06</span><div class="cuerpo"><p class="au" lang="en-AU">Thanks for getting back to me so quickly.</p><p class="es">Gracias por tu pronta respuesta.</p>
+<p class="orig">En el post: <span lang="en">I appreciate your prompt response</span></p>
+</div></li>
+<li class="frase"><span class="n">07</span><div class="cuerpo"><p class="au" lang="en-AU">Any questions, just let me know.</p><p class="es">Avísame si tienes preguntas.</p>
+<p class="orig">En el post: <span lang="en">Let me know if you have any questions</span></p>
+</div></li>
+<li class="frase"><span class="n">08</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll keep you posted.</p><p class="es">Te mantengo al tanto.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;ll keep you in the loop</span></p>
+</div></li>
+<li class="frase"><span class="n">09</span><div class="cuerpo"><p class="au" lang="en-AU">As mentioned in my last email…</p><p class="es">Según mi correo anterior…</p>
+<p class="orig">En el post: <span lang="en">As per my previous email…</span></p>
+<p class="nota"><b>Ojo:</b> «As per my last email» suena molesto.</p>
+</div></li>
+<li class="frase"><span class="n">10</span><div class="cuerpo"><p class="au" lang="en-AU">Could you expand a bit on…?</p><p class="es">¿Podrías ampliar…?</p>
+<p class="orig">En el post: <span lang="en">Could you elaborate on…?</span></p>
+</div></li>
+<li class="frase"><span class="n">11</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m getting in touch about…</p><p class="es">Te escribo por…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m reaching out regarding…</span></p>
+</div></li>
+<li class="frase"><span class="n">12</span><div class="cuerpo"><p class="au" lang="en-AU">Just for future reference,</p><p class="es">Para futura referencia.</p>
+<p class="orig">En el post: <span lang="en">For future reference</span></p>
+</div></li>
+<li class="frase"><span class="n">13</span><div class="cuerpo"><p class="au" lang="en-AU">Just confirming what we discussed…</p><p class="es">Para confirmar lo que hablamos…</p>
+<p class="orig">En el post: <span lang="en">To confirm our discussion</span></p>
+</div></li>
+<li class="frase"><span class="n">14</span><div class="cuerpo"><p class="au" lang="en-AU">Would you be able to…?</p><p class="es">Me gustaría pedirte…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to request…</span></p>
+</div></li>
+<li class="frase"><span class="n">15</span><div class="cuerpo"><p class="au" lang="en-AU">Let me know the next steps.</p><p class="es">Indícame los próximos pasos.</p>
+<p class="orig">En el post: <span lang="en">Please advise on next steps</span></p>
+</div></li>
+<li class="frase"><span class="n">16</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll get back to you by COB Thursday.</p><p class="es">Te respondo antes del cierre del jueves.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;ll get back to you by…</span></p>
+</div></li>
+<li class="frase"><span class="n">17</span><div class="cuerpo"><p class="au" lang="en-AU">On another note,</p><p class="es">En otro tema…</p>
+<p class="orig">En el post: <span lang="en">On a separate note</span></p>
+</div></li>
+<li class="frase"><span class="n">18</span><div class="cuerpo"><p class="au" lang="en-AU">As agreed,</p><p class="es">Como acordamos…</p>
+<p class="orig">En el post: <span lang="en">As we agreed</span></p>
+</div></li>
+<li class="frase"><span class="n">19</span><div class="cuerpo"><p class="au" lang="en-AU">Just coming back to…</p><p class="es">Vuelvo sobre…</p>
+<p class="orig">En el post: <span lang="en">I wanted to circle back on…</span></p>
+</div></li>
+<li class="frase"><span class="n">20</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s aim to finalise by…</p><p class="es">Apuntemos a cerrar para…</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s aim to finalize by…</span></p>
+<p class="nota"><b>Ojo:</b> Se escribe con «s».</p>
+</div></li>
+<li class="frase"><span class="n">21</span><div class="cuerpo"><p class="au" lang="en-AU">Could you have a look and let me know what you think?</p><p class="es">¿Puedes revisarlo y darme tu opinión?</p>
+<p class="orig">En el post: <span lang="en">Can you review and share your thoughts?</span></p>
+</div></li>
+<li class="frase"><span class="n">22</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ve looped in…</p><p class="es">Incluyo a… en este correo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m copying… on this</span></p>
+</div></li>
+<li class="frase"><span class="n">23</span><div class="cuerpo"><p class="au" lang="en-AU">Just so you&#x27;re across it,</p><p class="es">Para tu conocimiento.</p>
+<p class="orig">En el post: <span lang="en">For your awareness</span></p>
+</div></li>
+<li class="frase"><span class="n">24</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s catch up about this soon.</p><p class="es">Hablemos de esto pronto.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s touch base on this soon</span></p>
+</div></li>
+<li class="frase"><span class="n">25</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll send round some notes after the meeting.</p><p class="es">Envío un resumen después de la reunión.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;ll send a recap after the meeting</span></p>
+</div></li>
+<li class="frase"><span class="n">26</span><div class="cuerpo"><p class="au" lang="en-AU">Following our chat,</p><p class="es">Según lo que hablamos…</p>
+<p class="orig">En el post: <span lang="en">Per our conversation</span></p>
+</div></li>
+<li class="frase"><span class="n">27</span><div class="cuerpo"><p class="au" lang="en-AU">Just wanted to flag something with you.</p><p class="es">Quiero comentarte algo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to bring something to your attention</span></p>
+</div></li>
+<li class="frase"><span class="n">28</span><div class="cuerpo"><p class="au" lang="en-AU">Please ignore my last email.</p><p class="es">Ignora mi correo anterior.</p>
+<p class="orig">En el post: <span lang="en">Please disregard my previous email</span></p>
+</div></li>
+<li class="frase"><span class="n">29</span><div class="cuerpo"><p class="au" lang="en-AU">Just following up on my earlier request.</p><p class="es">Doy seguimiento a mi pedido anterior.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m following up on my earlier request</span></p>
+</div></li>
+<li class="frase"><span class="n">30</span><div class="cuerpo"><p class="au" lang="en-AU">Just want to make sure we&#x27;re on the same page.</p><p class="es">Asegurémonos de estar alineados.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s make sure we&#x27;re on the same page</span></p>
+</div></li>
+<li class="frase"><span class="n">31</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll run with this.</p><p class="es">Yo lidero esto.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;ll take the lead on this</span></p>
+</div></li>
+<li class="frase"><span class="n">32</span><div class="cuerpo"><p class="au" lang="en-AU">For your review and sign-off.</p><p class="es">Para tu revisión y aprobación.</p>
+<p class="orig">En el post: <span lang="en">For your review and approval</span></p>
+</div></li>
+<li class="frase"><span class="n">33</span><div class="cuerpo"><p class="au" lang="en-AU">As this is a bit urgent,</p><p class="es">Como es urgente…</p>
+<p class="orig">En el post: <span lang="en">As this is time-sensitive</span></p>
+</div></li>
+<li class="frase"><span class="n">34</span><div class="cuerpo"><p class="au" lang="en-AU">Could I get your thoughts by…?</p><p class="es">¿Me das tu opinión antes de…?</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d appreciate your input by…</span></p>
+</div></li>
+<li class="frase"><span class="n">35</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s jump on a call to discuss.</p><p class="es">Hagamos una llamada para hablarlo.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s schedule a call to discuss</span></p>
+</div></li>
+<li class="frase"><span class="n">36</span><div class="cuerpo"><p class="au" lang="en-AU">Just want to make sure nothing falls through the cracks.</p><p class="es">Que no se olvide nada.</p>
+<p class="orig">En el post: <span lang="en">I want to make sure nothing falls through the cracks</span></p>
+</div></li>
+<li class="frase"><span class="n">37</span><div class="cuerpo"><p class="au" lang="en-AU">Just to add to that,</p><p class="es">Para añadir a eso…</p>
+<p class="orig">En el post: <span lang="en">To add to that</span></p>
+</div></li>
+<li class="frase"><span class="n">38</span><div class="cuerpo"><p class="au" lang="en-AU">As mentioned earlier,</p><p class="es">Como mencioné antes…</p>
+<p class="orig">En el post: <span lang="en">As mentioned previously</span></p>
+</div></li>
+<li class="frase"><span class="n">39</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;d suggest…</p><p class="es">Propongo…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to propose…</span></p>
+</div></li>
+<li class="frase"><span class="n">40</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s come back to this after…</p><p class="es">Retomemos esto después de…</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s revisit this after…</span></p>
+</div></li>
+<li class="frase"><span class="n">41</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;m free on Tuesday arvo.</p><p class="es">Estoy disponible el martes a la tarde.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;m available on… at…</span></p>
+</div></li>
+<li class="frase"><span class="n">42</span><div class="cuerpo"><p class="au" lang="en-AU">For internal use only.</p><p class="es">Solo para uso interno.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">43</span><div class="cuerpo"><p class="au" lang="en-AU">Just a reminder to…</p><p class="es">No olvidemos…</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not forget to…</span></p>
+</div></li>
+<li class="frase"><span class="n">44</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll have a draft to you by…</p><p class="es">Te mando un borrador para…</p>
+<p class="orig">En el post: <span lang="en">I&#x27;ll have a draft ready by…</span></p>
+</div></li>
+<li class="frase"><span class="n">45</span><div class="cuerpo"><p class="au" lang="en-AU">Can you let me know you&#x27;ve got this?</p><p class="es">¿Me confirmas que lo recibiste?</p>
+<p class="orig">En el post: <span lang="en">Can you confirm receipt?</span></p>
+</div></li>
+<li class="frase"><span class="n">46</span><div class="cuerpo"><p class="au" lang="en-AU">Just a heads-up…</p><p class="es">Te aviso con tiempo…</p>
+<p class="orig">En el post: <span lang="en">I wanted to give you a heads up</span></p>
+</div></li>
+<li class="frase"><span class="n">47</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s prioritise this.</p><p class="es">Hagamos de esto una prioridad.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s make this a priority</span></p>
+</div></li>
+<li class="frase"><span class="n">48</span><div class="cuerpo"><p class="au" lang="en-AU">Thanks heaps for your time.</p><p class="es">Muchísimas gracias por tu tiempo.</p>
+<p class="orig">En el post: <span lang="en">As always, thank you for your time</span></p>
+</div></li>
+<li class="frase"><span class="n">49</span><div class="cuerpo"><p class="au" lang="en-AU">Looking forward to hearing your thoughts.</p><p class="es">Espero tus comentarios.</p>
+<p class="orig">En el post: <span lang="en">I look forward to your feedback</span></p>
+</div></li>
+<li class="frase"><span class="n">50</span><div class="cuerpo"><p class="au" lang="en-AU">Let me know what suits you best.</p><p class="es">Avísame qué te queda mejor.</p>
+<p class="orig">En el post: <span lang="en">Let me know what works best for you</span></p>
+</div></li>
+</ol></section>
+<section id="liderazgo" data-frases><h2>Contexto 05 · Leadership &amp; strategy</h2><h3>Liderazgo y estrategia</h3><p class="intro">Un líder australiano habla como uno más del equipo: menos «vision» y «empower», más «back», «sort» y «that&#x27;s on me».</p><ol class="frases">
+<li class="frase"><span class="n">01</span><div class="cuerpo"><p class="au" lang="en-AU">Here&#x27;s where I reckon we&#x27;re headed.</p><p class="es">Hacia dónde creo que vamos.</p>
+<p class="orig">En el post: <span lang="en">Here&#x27;s where I see us going</span></p>
+</div></li>
+<li class="frase"><span class="n">02</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s get clear on where we&#x27;re heading first.</p><p class="es">Primero definamos hacia dónde vamos.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s set the vision first</span></p>
+</div></li>
+<li class="frase"><span class="n">03</span><div class="cuerpo"><p class="au" lang="en-AU">I trust you to…</p><p class="es">Confío en que tú…</p>
+<p class="orig">En el post: <span lang="en">I want to empower you to…</span></p>
+<p class="nota"><b>Ojo:</b> «Empower» suena muy corporativo.</p>
+</div></li>
+<li class="frase"><span class="n">04</span><div class="cuerpo"><p class="au" lang="en-AU">We need to lift our game.</p><p class="es">Tenemos que subir el nivel.</p>
+<p class="orig">En el post: <span lang="en">We need to raise the bar</span></p>
+</div></li>
+<li class="frase"><span class="n">05</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s keep the momentum going.</p><p class="es">No perdamos el impulso.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not lose momentum</span></p>
+</div></li>
+<li class="frase"><span class="n">06</span><div class="cuerpo"><p class="au" lang="en-AU">That&#x27;s on me.</p><p class="es">Es mi responsabilidad.</p>
+<p class="orig">En el post: <span lang="en">I take full responsibility</span></p>
+</div></li>
+<li class="frase"><span class="n">07</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s lead by example.</p><p class="es">Lideremos con el ejemplo.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">08</span><div class="cuerpo"><p class="au" lang="en-AU">I want to make time for…</p><p class="es">Quiero hacer lugar para…</p>
+<p class="orig">En el post: <span lang="en">I want to create space for…</span></p>
+</div></li>
+<li class="frase"><span class="n">09</span><div class="cuerpo"><p class="au" lang="en-AU">I&#x27;ll let you run with it.</p><p class="es">No voy a controlar cada detalle.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not micromanage this</span></p>
+</div></li>
+<li class="frase"><span class="n">10</span><div class="cuerpo"><p class="au" lang="en-AU">I trust your judgement on this.</p><p class="es">Confío en tu criterio.</p>
+<p class="orig">En el post: <span lang="en">I trust your judgment on this</span></p>
+<p class="nota"><b>Ojo:</b> Se escribe «judgement».</p>
+</div></li>
+<li class="frase"><span class="n">11</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s stay ahead of the game.</p><p class="es">Mantengamos la delantera.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s stay ahead of the curve</span></p>
+</div></li>
+<li class="frase"><span class="n">12</span><div class="cuerpo"><p class="au" lang="en-AU">Tell me what&#x27;s blocking you and I&#x27;ll sort it.</p><p class="es">Dime qué te frena y lo resuelvo.</p>
+<p class="orig">En el post: <span lang="en">I want to remove barriers for you</span></p>
+</div></li>
+<li class="frase"><span class="n">13</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not forget there are people behind this.</p><p class="es">No perdamos lo humano.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not lose the human element</span></p>
+</div></li>
+<li class="frase"><span class="n">14</span><div class="cuerpo"><p class="au" lang="en-AU">We&#x27;re building something worthwhile.</p><p class="es">Construimos algo que vale la pena.</p>
+<p class="orig">En el post: <span lang="en">We&#x27;re building something meaningful</span></p>
+</div></li>
+<li class="frase"><span class="n">15</span><div class="cuerpo"><p class="au" lang="en-AU">I reckon we should shake things up.</p><p class="es">Quiero cambiar cómo se hacen las cosas.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to challenge the status quo</span></p>
+</div></li>
+<li class="frase"><span class="n">16</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not avoid the tough conversations.</p><p class="es">No evitemos las conversaciones difíciles.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s not shy away from hard conversations</span></p>
+</div></li>
+<li class="frase"><span class="n">17</span><div class="cuerpo"><p class="au" lang="en-AU">I want to help you develop.</p><p class="es">Quiero invertir en tu crecimiento.</p>
+<p class="orig">En el post: <span lang="en">I want to invest in your growth</span></p>
+</div></li>
+<li class="frase"><span class="n">18</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not compromise on quality.</p><p class="es">No bajemos la calidad.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s hold the line on quality</span></p>
+</div></li>
+<li class="frase"><span class="n">19</span><div class="cuerpo"><p class="au" lang="en-AU">I back this team.</p><p class="es">Creo en este equipo.</p>
+<p class="orig">En el post: <span lang="en">I believe in this team</span></p>
+</div></li>
+<li class="frase"><span class="n">20</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not underestimate the competition.</p><p class="es">No subestimemos a la competencia.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">21</span><div class="cuerpo"><p class="au" lang="en-AU">I want to be clear about what&#x27;s expected.</p><p class="es">Quiero dejar claras las expectativas.</p>
+<p class="orig">En el post: <span lang="en">I want to set clear expectations</span></p>
+</div></li>
+<li class="frase"><span class="n">22</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s let the numbers guide us.</p><p class="es">Decidamos con datos.</p>
+<p class="orig">En el post: <span lang="en">Let&#x27;s make data-driven decisions</span></p>
+</div></li>
+<li class="frase"><span class="n">23</span><div class="cuerpo"><p class="au" lang="en-AU">I think we need to change tack here.</p><p class="es">Corrijamos el rumbo.</p>
+<p class="orig">En el post: <span lang="en">I&#x27;d like to course-correct here</span></p>
+</div></li>
+<li class="frase"><span class="n">24</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s not spread ourselves too thin.</p><p class="es">No abarquemos demasiado.</p>
+<p class="orig"><span class="igual">Igual en Australia</span></p>
+</div></li>
+<li class="frase"><span class="n">25</span><div class="cuerpo"><p class="au" lang="en-AU">Let&#x27;s back what&#x27;s working.</p><p class="es">Apostemos más a lo que funciona.</p>
+<p class="orig">En el post: <span lang="en">I want to double down on what works</span></p>
+</div></li>
+</ol></section>
+<p id="vacio" class="vacio" hidden>No hay frases con esa búsqueda. Probá con una palabra en inglés o en español.</p>
+<footer><p>Fuente: el carrusel «250 frases profesionales» de @dcfluency en Instagram. Esta guía adapta las 225 frases de las capturas; faltan Liderazgo 26–50.</p><p>Modo estudio: se ve solo la frase australiana. Tocá una fila para ver el significado.</p></footer>
+</main>
+<script>
+(function(){
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+  var cuerpo=document.querySelector('.guia'),buscar=document.getElementById('buscar'),btn=document.getElementById('estudio'),estado=document.getElementById('estado'),vacio=document.getElementById('vacio');
+  var filas=[].slice.call(document.querySelectorAll('.frase')),secciones=[].slice.call(document.querySelectorAll('section[data-frases]'));
+  var total=filas.length;filas.forEach(function(f){f.dataset.q=norm(f.textContent)});
+  function filtrar(){
+    var q=norm(buscar.value.trim()),n=0;
+    filas.forEach(function(f){var ok=!q||f.dataset.q.indexOf(q)>-1;f.hidden=!ok;if(ok)n++});
+    secciones.forEach(function(s){s.hidden=!s.querySelector('.frase:not([hidden])')});
+    var claves=document.getElementById('claves');if(claves)claves.hidden=!!q;
+    vacio.hidden=n>0;
+    estado.textContent=q?(n+' de '+total+' frases'):(total+' frases');
+  }
+  buscar.addEventListener('input',filtrar);
+  btn.addEventListener('click',function(){
+    var on=btn.getAttribute('aria-pressed')!=='true';
+    btn.setAttribute('aria-pressed',on);
+    cuerpo.classList.toggle('estudio',on);
+    filas.forEach(function(f){f.classList.remove('vista');if(on)f.tabIndex=0;else f.removeAttribute('tabindex')});
+  });
+  function revelar(f){if(cuerpo.classList.contains('estudio'))f.classList.toggle('vista')}
+  filas.forEach(function(f){
+    f.addEventListener('click',function(){revelar(f)});
+    f.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();revelar(f)}});
+  });
+  filtrar();
+})();
+</script>
+</body>
+</html>
